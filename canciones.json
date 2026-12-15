@@ -1,0 +1,10 @@
+{
+  "Pop Latino":   [{"nombre": "Nombre de la canción 1", "archivo": "musica/pop-latino/cancion1.mp3"},
+                   {"nombre": "Nombre de la canción 2", "archivo": "musica/pop-latino/cancion2.mp3"}],
+  "Rock Clásico": [{"nombre": "Nombre de la canción 1", "archivo": "musica/rock-clasico/cancion1.mp3"}],
+  "Cumbia": [], "Norteño": [], "Banda": [], "Reggaetón": [], "Salsa": [], "Balada": [],
+  "Jazz": [], "Blues": [], "Electrónica": [], "House": [], "Lo-Fi": [], "Chillout": [],
+  "Hip Hop": [], "R&B": [], "Metal": [], "Punk": [], "Indie": [], "Folk": [],
+  "Reggae": [], "Clásica": [], "Jhony 23 Noticias": [],
+  "Mis canciones": [{"nombre": "Mi canción 1", "archivo": "musica/mis-canciones/cancion1.mp3"}]
+}
