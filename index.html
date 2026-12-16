@@ -91,7 +91,7 @@ function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t
 // Si dejas la clave vacía, usa la voz del navegador y las noticias de ejemplo.
 const CONFIG={GOOGLE_API_KEY:"",VOICE:"es-US-Neural2-B",
   // Voz de Jhony en Hugging Face. HF_SPACE:"" la desactiva. Space PÚBLICO = sin token. NUNCA pongas un token aquí si el repositorio es público.
-  HF_SPACE:"Thesheko/VOZ",HF_TOKEN:"",HF_VOZ:"Español MX - hombre (Jorge)",HF_TONO:0,HF_INDEX:0.75,HF_METODO:"rmvpe",HF_WAIT:6000,
+  HF_SPACE:"Thesheko/VOZ",HF_TOKEN:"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",HF_VOZ:"Español MX - hombre (Jorge)",HF_TONO:0,HF_INDEX:0.75,HF_METODO:"rmvpe",HF_WAIT:6000,
   // HF_VOZ: "Polaco - hombre (Marek)" | "Español MX - hombre (Jorge)" | "Español ES - hombre (Alvaro)" | "Inglés US - hombre (Guy)"  ·  HF_METODO: rmvpe | harvest | crepe | pm
   // Noticias: RSS de Google Noticias. Lo normal es leer noticias.json (lo genera GitHub Actions cada hora, ver README).
   // Si no existe, intenta leer el RSS directo a través de un proxy CORS de terceros (puede fallar o limitarse). Déjalo "" para no usarlo.
